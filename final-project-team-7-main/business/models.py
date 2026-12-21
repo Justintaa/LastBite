@@ -403,9 +403,9 @@ class Bid(models.Model):
         """Validate bid amount"""
         from django.core.exceptions import ValidationError
         
-        # Check if product is set
-        if not self.product:
-            return  # Skip validation if product not set (will be set by form)
+        # Skip validation if the product or amount isn't set (the form reports those errors)
+        if not self.product_id or self.amount is None:
+            return
         
         if self.product.min_price and self.amount < self.product.min_price:
             raise ValidationError(f"Bid must be at least ${self.product.min_price}")
