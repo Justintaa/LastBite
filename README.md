@@ -5,7 +5,6 @@ LastBite is a full-stack Django web application that helps reduce food waste. Bu
 Live demo: https://lastbite-4tyb.onrender.com (Free-tier hosting: the first load can take 30 to 50 seconds if the app has been idle.)
 
 Features
-
 Customer and business registration and login, with separate flows for each role
 Business dashboard for managing listings and products, plus an editable public business page
 Dynamic pricing that lowers a product's price as its end time gets closer
@@ -19,7 +18,7 @@ Frontend: HTML, CSS, JavaScript, Django Templates
 Payments: Stripe API
 Testing and CI: Django test framework, GitHub Actions
 Deployment: Docker, Docker Compose, Render, Gunicorn, WhiteNoise
-
+What I Worked On
 
 LastBite was a team academic project. My main contributions:
 
@@ -94,6 +93,3 @@ Add stronger form validation and error handling
 Improve mobile responsiveness
 Add search and filters for listings
 Add clearer notifications for checkout and bidding
-## Notes
-
-This project was created for academic purposes and is intended as a portfolio demonstration of full-stack Django development. API keys, database passwords, and secret keys should be stored locally in `.env` and should not be committed to GitHub.
