@@ -1,12 +1,11 @@
 LastBite - Food Marketplace Web Application
 
-CI
-
 LastBite is a full-stack Django web application that helps reduce food waste. Businesses list discounted food, and customers browse, bid on, and buy it.
 
 Live demo: https://lastbite-4tyb.onrender.com (Free-tier hosting: the first load can take 30 to 50 seconds if the app has been idle.)
 
 Features
+
 Customer and business registration and login, with separate flows for each role
 Business dashboard for managing listings and products, plus an editable public business page
 Dynamic pricing that lowers a product's price as its end time gets closer
@@ -20,7 +19,7 @@ Frontend: HTML, CSS, JavaScript, Django Templates
 Payments: Stripe API
 Testing and CI: Django test framework, GitHub Actions
 Deployment: Docker, Docker Compose, Render, Gunicorn, WhiteNoise
-What I Worked On
+
 
 LastBite was a team academic project. My main contributions:
 
@@ -73,7 +72,7 @@ STRIPE_SECRET_KEY	Stripe secret key
 Do not commit a real .env file.
 
 Project Structure
-text
+
 .
 ├── .github/workflows/ci.yml       # Runs the tests on GitHub Actions
 └── final-project-team-7-main/
@@ -88,6 +87,7 @@ text
     ├── compose.yaml               # Docker Compose configuration
     ├── Dockerfile
     └── entrypoint.sh              # Startup script
+    
 Future Improvements
 Add tests for the cart and checkout flow
 Add stronger form validation and error handling
